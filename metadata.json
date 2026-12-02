@@ -1,0 +1,6 @@
+{
+  "name": "SidelineReel",
+  "description": "Youth soccer highlight review prototype for coaches verifying jersey numbers before sending weekly family reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
